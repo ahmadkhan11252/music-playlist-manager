@@ -1,0 +1,5 @@
+main.exe
+playlist.txt
+*.o
+*.obj
+.vscode/

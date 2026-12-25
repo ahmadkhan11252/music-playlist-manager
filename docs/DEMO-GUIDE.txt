@@ -1,0 +1,41 @@
+DEMO GUIDE - Music Playlist Manager (about 4 minutes)
+
+BEFORE THE DEMO
+1. Double-click main.exe
+2. Type 18 and press Enter
+3. Open http://localhost:8080 in the browser
+4. Keep the black window running in the background
+
+DEMO SCRIPT
+1. "This is our Music Playlist Manager. The brain is C++, about 60 percent,
+   and the web page is the face, about 40 percent."
+2. Point at the Song Library: "The library is an ARRAY of 12 fixed songs.
+   Access by number is O(1)."
+3. Click Add on songs 1, 2 and 3: "Added songs go into a DOUBLY LINKED LIST
+   playlist. Each node has prev and next pointers."
+4. Click Play Next on song 5: "This goes into a QUEUE. First in, first out."
+5. Click Next: "Paper Planes plays first because the queue has priority.
+   The previous song was pushed onto the history STACK."
+6. Click Back: "Back pops the stack, so the last played song returns.
+   Last in, first out."
+7. Type "rain" in the search box: "This is LINEAR SEARCH in C++, O(n)."
+8. Clear the search and click Sort A-Z: "This is BUBBLE SORT, O(n squared)."
+9. Click Save, delete a song, then click Load:
+   "The playlist is saved to a file and loaded back. The deleted song returns."
+10. Close with: "Array for the library, doubly linked list for the playlist,
+    queue for Play Next, and stack for history. Thank you."
+
+IF SOMETHING GOES WRONG
+- Page does not open: make sure main.exe is running and option 18 was chosen.
+- Port error: close the old black window first, then run main.exe again.
+- Backup plan: use the console menu options 1 to 17. Everything works there too.
+
+NEW FEATURES TO SHOW
+1. Click the heart on Tum Hi Ho, then click Favourites filter.
+2. Add 3 songs to playlist. Try adding the same song again and show duplicate warning.
+3. Turn Shuffle ON and press Next.
+4. Click Repeat to cycle OFF -> ALL -> ONE.
+5. Add your own song using the form and search for it.
+6. Sort by Artist, then by Duration.
+7. Show the DSA dashboard cards at the bottom and explain complexities.
+8. Press Export Playlist to download the playlist text file.
