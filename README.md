@@ -8,6 +8,13 @@ page to the browser.
 
 **University of Swabi — BS Software Engineering**
 
+## Live Demo
+
+Try the web version here: https://ahmadkhan11252.github.io/music-playlist-manager/
+
+The live demo mirrors the C++ project features in the browser. The original
+project source is `main.cpp`.
+
 ## Features
 
 - 42 starting songs, including 10 each by Arijit Singh, Atif Aslam, and Neha Kakkar
@@ -69,6 +76,7 @@ Then choose option **18** and open `http://127.0.0.1:8080`.
 
 ```text
 main.cpp
+index.html        Live web demo for GitHub Pages
 README.md
 docs/
   REPORT.md
