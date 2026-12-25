@@ -72,7 +72,6 @@ main.cpp
 README.md
 docs/
   REPORT.md
-  Music-Playlist-Manager-Report.pdf
   DEMO-GUIDE.txt
 ```
 
